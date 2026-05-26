@@ -1,42 +1,102 @@
-# Abdelhafid Guesmia
+# Hi, I'm Abdelhafid Guesmia
 
-**AI engineer.** I build systems at the intersection of language models, data pipelines, and automation — things that run in production, not just notebooks.
+AI/ML Engineer focused on building production-grade AI systems, scalable automation pipelines, and reliable data infrastructure.
 
-My work tends to live in three areas: **LLM applications** (RAG pipelines, AI agents, document intelligence), **data infrastructure** (scrapers, ETL, analytics dashboards), and **applied ML** (predictive models, MLOps pipelines). Most of it is Python, most of it is for clients who need it to work reliably and keep working.
-
----
-
-## What I build
-
-**LLM applications**  
-RAG systems, document Q&A, multi-step AI agents with tool use, Claude/OpenAI API integrations. Production-grade — with proper chunking, retrieval, caching, and error handling.
-
-**Data pipelines & scraping**  
-Scrapy spiders, Playwright-based scrapers, ETL pipelines into PostgreSQL or cloud warehouses, anti-detection at scale. Built for unattended operation over months.
-
-**Machine learning, end-to-end**  
-Feature engineering, XGBoost / scikit-learn models, hyperparameter tuning with Optuna, model serving via FastAPI, retraining pipelines. The full loop, not just the training step.
+I work across the full lifecycle of AI products — from data collection and experimentation to deployment, monitoring, and long-running production operation. My main interests are LLM applications, multimodal AI, retrieval systems, backend engineering, and large-scale automation.
 
 ---
 
-## Stack
+## What I Work On
 
+- Production-ready LLM applications
+- Retrieval-Augmented Generation (RAG)
+- AI agents with tool use
+- Multimodal AI pipelines
+- OCR & document understanding systems
+- Machine learning pipelines & model serving
+- Large-scale scraping & ETL infrastructure
+- Backend APIs & automation systems
+
+---
+
+## Tech Stack
+
+```text
+Languages: Python, SQL
+
+AI/LLM:
+OpenAI API, Claude API, LangChain, LlamaIndex,
+RAG, AI Agents, Prompt Engineering,
+Vector Search, Embeddings, Multimodal AI
+
+Machine Learning:
+Scikit-learn, XGBoost, LightGBM,
+Optuna, Feature Engineering, Model Serving
+
+Computer Vision:
+Image Processing, OCR Pipelines,
+Multimodal Models, Document Understanding
+
+Data:
+PostgreSQL, MongoDB, FAISS,
+ChromaDB, Pandas, NumPy, Parquet
+
+Backend/Infra:
+FastAPI, Docker, Linux,
+Git, GitHub Actions, CI/CD
+
+Scraping & Automation:
+Scrapy, Playwright,
+BeautifulSoup, Requests
+
+Visualization & Monitoring:
+Plotly, Matplotlib, Grafana
 ```
-Languages    Python · SQL
-LLM          OpenAI API · Anthropic Claude · LangChain · LlamaIndex
-ML           Scikit-learn · XGBoost · LightGBM · Optuna · Pandas · NumPy
-Scraping     Scrapy · Playwright · BeautifulSoup · Requests
-Data         PostgreSQL · MongoDB · Chroma · FAISS · Parquet
-Infra        FastAPI · Docker · Linux · GitHub Actions
-Viz          Plotly · Matplotlib · Grafana
-```
 
 ---
 
-## Contact
+## Engineering Approach
 
-**Email** — abdelhafidguesmia68@gmail.com
-**Phone Number** — +2137784413649
-**Website** — https://guesmia.vercel.app
+I enjoy building systems that are reliable in production, not just experimental prototypes.
 
-Open to freelance contracts in AI/ML engineering, data pipelines, and LLM applications.
+My work emphasizes maintainability, observability, scalability, and long-term operational stability. I prefer pragmatic engineering decisions, clean architecture, and automation-first workflows that reduce manual maintenance over time.
+
+---
+
+## Current Focus
+
+- LLM-powered enterprise systems
+- Multimodal document intelligence
+- AI infrastructure & orchestration
+- Retrieval optimization
+- Autonomous AI workflows
+- Scalable data pipelines
+
+---
+
+## Experience
+
+### AI/ML Engineer — Symloop - Loop In Technology
+
+Production AI systems, RAG pipelines, multimodal processing, backend infrastructure, and large-scale automation workflows.
+
+### Data Scientist — Ooredoo Algeria
+
+Machine learning pipelines, analytics systems, forecasting, ETL automation, and operational reporting.
+
+### Software Engineering Intern — Ooredoo Algeria
+
+Backend development, internal automation tools, database workflows, and deployment support.
+
+---
+
+## Education
+
+**Master’s Degree in Computer Science**  
+Higher National School of Computer Science (ESI Algiers)
+
+---
+
+## Interests
+
+Artificial Intelligence · Distributed Systems · Automation · Information Retrieval · Computer Vision · Data Engineering · System Design
